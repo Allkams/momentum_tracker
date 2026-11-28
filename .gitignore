@@ -46,3 +46,13 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# Android signing
+*.jks
+*.keystore
+android/key.properties
+
+# Secrets / environment
+.env
+.env.*
+google-services.json
